@@ -96,11 +96,11 @@ git clone git@github.com:EpitechMscProPromo2029/T-ENT-500-PAR-5-1-portfolio-15.g
 
 cd T-ENT-500-PAR-5-1-portfolio-15
 
-### 3. Lancer le portfolio
+## 🌐 Portfolio en ligne
 
-Ouvrez le fichier `index.html` dans votre navigateur.
+**Consulter mon portfolio :** [My Portfolio](https://hustler564.github.io/Portfolio/)
 
-Vous pouvez également utiliser l'extension **Live Server** de Visual Studio Code pour visualiser le site pendant son développement.
+Ce site présente mon parcours, mes compétences techniques, mes projets et mes expériences.
 
 ---
 
