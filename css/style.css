@@ -3022,6 +3022,7 @@ HERO BUTTONS — PREMIUM DESIGN
 
 /* Bouton principal : Voir mes projets */
 .hero-buttons a:first-child {
+    overflow: hidden;
     color: #071321;
     background: linear-gradient(135deg, #35c5ff, #00d4ff);
     border-color: rgba(53, 197, 255, 0.8);
@@ -3062,7 +3063,7 @@ HERO BUTTONS — PREMIUM DESIGN
 }
 
 /* Bouton secondaire : Me contacter */
-.hero-buttons a:last-child {
+.hero-buttons a:not(:first-child) {
     color: #35c5ff;
     background: rgba(15, 23, 42, 0.45);
     border: 1.5px solid #35c5ff;
@@ -3071,7 +3072,7 @@ HERO BUTTONS — PREMIUM DESIGN
     backdrop-filter: blur(8px);
 }
 
-.hero-buttons a:last-child:hover {
+.hero-buttons a:not(:first-child):hover {
     color: #071321;
     background: #35c5ff;
     border-color: #35c5ff;
