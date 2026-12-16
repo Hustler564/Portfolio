@@ -4685,3 +4685,130 @@ PROJET 07 : SMART FRIDGE (Gantt)
     color: #94a3b8;
     font-size: 0.7rem;
 }
+
+
+
+/* ========================================
+BOUTONS DU HERO : ANIMATIONS
+======================================== */
+
+/* 1. Apparition en cascade au chargement de la page */
+
+@keyframes hero-btn-in {
+    from {
+        opacity: 0;
+        transform: translateY(24px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.hero-buttons a {
+    isolation: isolate;
+    animation: hero-btn-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.hero-buttons a:nth-child(1) { animation-delay: 0.35s; }
+.hero-buttons a:nth-child(2) { animation-delay: 0.5s; }
+.hero-buttons a:nth-child(3) { animation-delay: 0.65s; }
+
+/* 2. Petite icône qui bouge au survol */
+
+.hero-buttons a::after {
+    display: inline-block;
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+}
+
+.hero-buttons a:nth-child(1)::after,
+.hero-buttons a:nth-child(2)::after {
+    content: "→";
+}
+
+.hero-buttons a:nth-child(3)::after {
+    content: "↓";
+}
+
+.hero-buttons a:nth-child(1):hover::after,
+.hero-buttons a:nth-child(2):hover::after {
+    transform: translateX(5px);
+}
+
+@keyframes hero-cv-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(4px); }
+}
+
+.hero-buttons a:nth-child(3):hover::after {
+    animation: hero-cv-bounce 0.8s ease-in-out infinite;
+}
+
+/* 3. Bouton principal : reflet lumineux qui passe régulièrement */
+
+@keyframes hero-shine {
+    0%, 60% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+.hero-buttons a:first-child::before {
+    animation: hero-shine 3.5s ease-in-out 1.5s infinite;
+}
+
+/* 4. Boutons secondaires : remplissage de gauche à droite au survol */
+
+.hero-buttons a:not(:first-child) {
+    overflow: hidden;
+}
+
+.hero-buttons a:not(:first-child)::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: #35c5ff;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+}
+
+.hero-buttons a:not(:first-child):hover {
+    background: rgba(15, 23, 42, 0.45);
+}
+
+.hero-buttons a:not(:first-child):hover::before {
+    transform: scaleX(1);
+}
+
+/* 5. Effet d'appui au clic */
+
+.hero-buttons a:active {
+    transform: translateY(-1px) scale(0.97);
+}
+
+/* Respect des préférences de mouvement */
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-buttons a,
+    .hero-buttons a::before,
+    .hero-buttons a::after {
+        animation: none;
+        transition: none;
+    }
+
+    .hero-buttons a:not(:first-child)::before {
+        transform: scaleX(0);
+    }
+
+    .hero-buttons a:not(:first-child):hover::before {
+        transform: scaleX(1);
+    }
+}
