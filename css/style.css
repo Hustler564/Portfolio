@@ -4602,3 +4602,86 @@ NOUVEAUX PROJETS : EPIMON, POPEYE, CHOCOLATINE
     color: #cbd5e1;
     font-size: 0.78rem;
 }
+
+
+
+/* ========================================
+PROJET 07 : SMART FRIDGE (Gantt)
+======================================== */
+
+.smartfridge-visual {
+    background: radial-gradient(circle at 50% 45%, #1e2a78, #101827 72%);
+}
+
+.gantt-mockup {
+    width: min(78%, 300px);
+    padding: 12px 14px;
+    margin-bottom: 22px;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 14px;
+    background: rgba(15, 23, 42, 0.9);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+    transform: rotate(2deg);
+    font-size: 0.75rem;
+    color: #e2e8f0;
+}
+
+.gantt-header,
+.gantt-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 600;
+}
+
+.gantt-header {
+    margin-bottom: 8px;
+}
+
+.gantt-go {
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    font-size: 0.65rem;
+}
+
+.gantt-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 0;
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.gantt-label {
+    width: 68px;
+    color: #94a3b8;
+    font-size: 0.7rem;
+}
+
+.gantt-track {
+    position: relative;
+    flex: 1;
+    height: 10px;
+}
+
+.gantt-bar {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    border-radius: 4px;
+}
+
+.gantt-bar.bar-1 { left: 0; width: 25%; background: #3b82f6; }
+.gantt-bar.bar-2 { left: 25%; width: 25%; background: #22c55e; }
+.gantt-bar.bar-3 { left: 50%; width: 32%; background: #f59e0b; }
+.gantt-bar.bar-4 { left: 82%; width: 18%; background: #f43f5e; }
+
+.gantt-footer {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
+    color: #94a3b8;
+    font-size: 0.7rem;
+}
